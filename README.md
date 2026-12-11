@@ -1,49 +1,51 @@
-# Proteam Fitness
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ef4444,100:f97316&height=200&section=header&text=ProTeam%20Fitness&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Gym%20Website%20·%20Vesu%2C%20Surat&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+</p>
 
-Website for **Proteam Fitness**, a high-energy gym in Vesu, Surat. Visitors can explore programs, trainers, membership plans and the class schedule, check their BMI, and book a free trial over WhatsApp.
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Radix%20UI-161618?style=for-the-badge&logo=radixui&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" />
+</p>
 
-This repository contains the **production build** (static site) prepared for Hostinger.
+<p align="center">
+  <a href="https://fenildigitech.github.io/ProTeam-Fitness/"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-Open%20Website-ef4444?style=for-the-badge" /></a>
+  <a href="https://www.linkedin.com/in/fenilbp2301/"><img src="https://img.shields.io/badge/Built%20by-Fenil%20Patel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
 
-## Features
+> Website for **ProTeam Fitness**, a high-energy gym in Vesu, Surat. Visitors explore programs, trainers, plans and the class schedule, check their BMI, and book a free trial on WhatsApp in seconds.
 
-- Hero, about and gallery sections
-- Programs: Strength Training, HIIT & Cardio, Personal Training
-- Trainer profiles
-- Membership plans: Basic, Premium and Elite
-- Class schedule
-- BMI calculator
-- Member testimonials
-- Free trial booking form that opens WhatsApp with the name and phone filled in
-- Google Maps location embed and contact section
-- Mobile-first, dark theme with red and orange accents
+## ✨ Highlights
 
-## Tech Stack
+<table>
+<tr><td width="50%" valign="top"><h3>💪 Programs</h3>Strength Training, HIIT & Cardio and Personal Training.</td><td width="50%" valign="top"><h3>🧑‍🏫 Trainers</h3>Trainer profiles with photos and specialties.</td></tr>
+<tr><td width="50%" valign="top"><h3>💳 Membership Plans</h3>Basic, Premium and Elite — clear pricing at a glance.</td><td width="50%" valign="top"><h3>📅 Class Schedule</h3>Weekly timetable so members can plan their sessions.</td></tr>
+<tr><td width="50%" valign="top"><h3>⚖️ BMI Calculator</h3>Instant BMI check with a friendly result.</td><td width="50%" valign="top"><h3>📲 Free Trial on WhatsApp</h3>Form opens WhatsApp with name and phone pre-filled.</td></tr>
+</table>
 
-- React single-page app compiled with Vite (hashed assets in `assets/`)
-- Tailwind CSS utility classes, Radix UI, Lucide icons
-- Wouter for client-side routing
-- Google Fonts: Inter
+## 🌐 Live on GitHub Pages
 
-## Project Structure
+The production build is committed at the repo root and served from **GitHub Pages**:
+**https://fenildigitech.github.io/ProTeam-Fitness/**
 
-```
+## 📁 Structure
+
+```text
 .
-├── index.html            # App entry and meta tags
-├── assets/               # Compiled JS and CSS bundles
-├── hero-bg.png           # Hero background
-├── about-1.png, about-2.png
-├── gallery-1.png ... gallery-3.png
-├── trainer-1.png ... trainer-4.png
-├── opengraph.jpg         # Social share image
-├── favicon.svg
-└── robots.txt
+├── index.html / 404.html   # app entry (404 = SPA fallback)
+├── assets/                 # compiled JS & CSS bundles
+├── hero-bg.png, about-*.png, gallery-*.png, trainer-*.png
+├── opengraph.jpg           # social share image
+├── favicon.svg · robots.txt
+└── proteam-fitness-hostinger.zip  # same build, ready for Hostinger
 ```
 
-## Deployment (Hostinger)
+## 🚀 Deploy on Hostinger
 
-1. Log in to hPanel and open **File Manager**.
-2. Upload the contents of this repo into `public_html/` (the files, not the folder).
-3. Add an `.htaccess` file in `public_html/` so page refreshes and direct links do not give a 404:
+1. hPanel → **File Manager** → upload the zip into `public_html/` and extract.
+2. Add this `.htaccess` so refreshes don't 404:
 
 ```apache
 <IfModule mod_rewrite.c>
@@ -56,13 +58,14 @@ This repository contains the **production build** (static site) prepared for Hos
 </IfModule>
 ```
 
-4. Open your domain and check that the site loads.
+> ℹ️ The GitHub Pages copy uses the `/ProTeam-Fitness/` base path; the zip uses `/` for a root domain.
 
-Any static host also works (Netlify, Vercel, Cloudflare Pages, Nginx with `try_files $uri /index.html`).
+---
 
-## Before Going Live
-
-- The page title and description in `index.html` still say "built on Replit. Update this description". Replace them with real text for SEO and link previews.
-- The images are large PNGs (about 1 to 1.5 MB each, 14 MB in total). Converting them to WebP will make the site load much faster.
-- The footer says © 2024. Update the year if needed.
-- Check that the WhatsApp number and the Google Maps embed point to the correct gym.
+<p align="center">
+  <b>Made with ❤️ by <a href="https://github.com/FenilDigiTech">Fenil Patel</a></b><br/>
+  <sub>Full-Stack Developer · AI Agents & Automation · Surat, India</sub><br/><br/>
+  <a href="https://www.linkedin.com/in/fenilbp2301/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:digitalfenilpatel@gmail.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/FenilDigiTech"><img src="https://img.shields.io/badge/-More%20Projects-181717?style=flat-square&logo=github&logoColor=white" /></a>
+</p>
